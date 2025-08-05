@@ -1,6 +1,10 @@
 # Hi there, I'm Sreenandha V R 👋
 
 <div align="center">
+  <img src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" alt="Coding" width="500"/>
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Frontend-focused+MERN+Stack+Developer;Building+User-Centric+Web+Applications;Always+learning+new+technologies" alt="Typing SVG" />
 </div>
 
@@ -180,6 +184,6 @@ const sreenandha = {
   
 **✨ Let's build something amazing together! ✨**
 
-*"Code is like magic – if you know the spell, you can build anything."*
+*"I am a detail-oriented and perfectionist developer who believes in writing clean, efficient code."*
 
 </div>
