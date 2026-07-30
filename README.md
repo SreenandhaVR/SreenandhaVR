@@ -1,131 +1,131 @@
-# Hi there, I'm Sreenandha V R 👋
-
 <div align="center">
-  <img src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" alt="Coding" width="500"/>
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Frontend-focused+MERN+Stack+Developer;Building+User-Centric+Web+Applications;Always+learning+new+technologies" alt="Typing SVG" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2196F3,100:38bdae&height=220&section=header&text=Sreenandha%20V%20R&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20Node.js%20%C2%B7%20AWS&descAlignY=58&descSize=18"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sreenandhavr&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sreenandhavr?label=Followers&style=social" alt="GitHub followers" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=38BDAE&center=true&vCenter=true&width=600&lines=Building+scalable+full-stack+apps;React+%2F+Next.js+%2F+Node.js+%2F+AWS;Currently+shipping+Momaa+AI+%F0%9F%91%B6;Open+to+work+%E2%80%94+immediate+joiner+%F0%9F%9A%80" alt="Typing SVG" />
+
+<p>
+  <a href="https://www.linkedin.com/in/sreenandha/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://medium.com/@sreenandhavr161"><img src="https://img.shields.io/badge/Medium-Read-12100E?style=flat-square&logo=medium&logoColor=white"/></a>
+  <a href="mailto:sreenandhavr161@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.leetcode.com/sreenandha"><img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square"/>
 </p>
 
----
-
-## 🚀 About Me
-
-I'm a passionate **Frontend-focused MERN Stack Developer** from **Thrissur, Kerala, India** 🇮🇳, dedicated to building user-centric web applications that solve real-world problems.
-
-- 🔭 Currently working on [**Platesy Admin Panel**](https://platesy-admin.icodebdev.com/)
-- 🌱 Learning **TypeScript**, **Advanced React patterns**, **System Design**, and **UI/UX best practices**
-- 👯 Looking to collaborate on **Open source MERN stack projects** & **Dashboard development**
-- 📝 Regular writer on [**Medium**](https://medium.com/@sreenandhavr161)
-- 💬 Ask me about **React.js, Node.js, MongoDB, Express.js, Dashboard Development**
-- ⚡ Fun fact: I built an AI content filter that detects if your food photo is actually food! 🍕
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?style=for-the-badge&logo=ant-design&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-### Mobile Development
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
-
----
-
-## 💼 Professional Experience
-
-### 🏢 Full Stack Developer Intern | iCodeBees Private Limited
-**Jan 2025 - Apr 2025**
-- Built **Platesy** social food-sharing platform with comprehensive admin panel
-- Implemented **AI-powered content filtering** using Clarifai API
-- Developed secure **image upload modules** with Multer
-- Created real-time content moderation systems
-
-### 🏢 Full Stack Developer Intern | N-OMS Consultancy Pvt Ltd
-**May 2024 - Jul 2024**
-- Created **Employee Management Dashboard** with automated document generation
-- **Reduced code redundancy by 40%** and improved load times by 20%
-- Built **PDF auto-generation** for HR documents using @react-pdf/renderer
-- Optimized data visualization with reusable components
-
----
-
-## 🚀 Featured Projects
-
-### 🍽️ [Platesy - Social Food Sharing Platform](https://platesy-admin.icodebdev.com/) (April 2025)
-**Tech:** React.js • Node.js • Express.js • MongoDB • Clarifai API • Multer
-- Complete admin panel with user, post, and order management
-- AI-powered food image detection and NSFW content filtering
-- Secure file upload and validation systems
-
-### 🏢 N-OMS Multi-Tenant Office Management System (July 2024)
-**Tech:** React.js • Ant Design • Node.js • MongoDB
-- Employee registration and management dashboard
-- Automated document generation for HR processes
-- Optimized data visualization with reusable components
-
-### 📱 TailorMade Android Application (Dec 2021 - Apr 2022)
-**Tech:** Kotlin • XML • Android Studio • Figma
-- Location-based tailoring shop finder
-- Custom measurement and order management system
-- Admin panel for catalog and banner management
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sreenandhavr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreenandhavr&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sreenandhavr&theme=tokyonight" alt="GitHub Streak" />
-</div>
+<br/>
+
+## <img src="https://api.iconify.design/lucide:compass.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> About Me
+
+I'm a **Full Stack Developer** from **Thrissur, Kerala, India** 🇮🇳 with ~2 years of experience building production web apps across startups and client work. I specialize in the **React / Next.js / Node.js** ecosystem, with hands-on experience deploying and scaling on **AWS**.
+
+```txt
+role         → Full Stack Developer, immediate joiner
+based in     → Thrissur, Kerala, India
+core stack   → React · Next.js · TypeScript · Node.js · Express · MongoDB · AWS
+also comfortable with → MySQL · PostgreSQL · Docker · CI/CD
+background   → Co-founded Corestone Innovations (incubated at CITIC, CUSAT — later acquired)
+```
+
+- <img src="https://api.iconify.design/lucide:rocket.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Built **Kerides**, a Next.js Kerala tourism & travel booking platform
+- <img src="https://api.iconify.design/lucide:sprout.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Shipped **Sahachari**, a rural e-commerce platform live on the Play Store for Chittur Panchayat
+- <img src="https://api.iconify.design/lucide:utensils.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Built **Platesy**, a MERN social food-sharing platform with 2,000+ users
+- <img src="https://api.iconify.design/lucide:bus.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Recognized at **Codex Nightline Hackathon** for **Ride or Wait**, an AI public transport companion for Kochi commuters
+- <img src="https://api.iconify.design/lucide:baby.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Currently building **Momaa AI**, an AI-powered parenting assistant for new mothers
+- <img src="https://api.iconify.design/lucide:sparkles.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Sharpening **DSA** (Striver's A2Z) and exploring **Go (Golang)**
+- <img src="https://api.iconify.design/lucide:users.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Open to collaborating on **civic-tech**, **open source**, and **AI-integrated web apps**
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:wrench.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> Tech Stack
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sreenandhavr&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,html,css,nodejs,express,mongodb,mysql,postgres,aws,docker,git,github,figma,postman&theme=dark" />
+
 </div>
 
----
+<br/>
 
-## 🎓 Education
+## <img src="https://api.iconify.design/lucide:briefcase.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> Experience
 
-**M Voc Software Application Development**  
-*Cochin University of Science and Technology | Kochi, Kerala | 2025*
+<details open>
+<summary><b>🏢 Full Stack Developer — Corestone Innovations</b></summary>
+<br/>
 
-**B Voc Software Application Development**  
-*St Mary's College | Thrissur, Kerala | 2022*
+- Built **Kerides**, a Next.js-based Kerala tourism and travel booking platform
+- Startup incubated at **CITIC, CUSAT** and later acquired by a Singapore-based company
+</details>
 
----
+<details>
+<summary><b>🏢 Full Stack Developer Intern — iCodeBees Private Limited</b> <i>(Jan 2025 – Apr 2025)</i></summary>
+<br/>
 
-## 📝 Latest Blog Posts
+- Built **Platesy**, a social food-sharing platform with a full admin panel
+- Implemented AI-powered content filtering using the Clarifai API
+- Developed secure image upload modules with **Multer**
+</details>
+
+<details>
+<summary><b>🏢 Full Stack Developer Intern — N-OMS Consultancy Pvt Ltd</b> <i>(May 2024 – Jul 2024)</i></summary>
+<br/>
+
+- Built the **Pune Keraleeya Samaj** community portal (contributed the footer module) and an internal Employee Management Dashboard
+- Reduced code redundancy by **40%** and improved load times by **20%**
+- Built automated **PDF generation** for HR documents using `@react-pdf/renderer`
+</details>
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:hammer.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> Currently Building
+
+### 👶 Momaa AI — AI-Powered Parenting Assistant
+`React` `Next.js` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Gemini/OpenAI API` `WhatsApp Business API`
+
+An AI parenting assistant that helps new mothers care for their babies with confidence through a chat-based interface — analyzing cry patterns, feeding schedules, sleep routines, and developmental milestones to give personalized, age-based guidance, with WhatsApp integration and multilingual support.
+
+- Built the responsive frontend (React, Next.js, TypeScript, Tailwind CSS)
+- Built secure backend APIs (Node.js, Express.js, MongoDB) and designed the database schema for baby profiles, schedules, and activity history
+- Integrated Gemini/OpenAI models for personalized recommendations and a ChatGPT-style conversational UX
+- Implemented authentication and secure user data management
+
+### 🚌 Ride or Wait — AI Public Transport Companion
+`React` `AI Integration` `Vercel` `Lovable`
+
+Built during the Codex Nightline Hackathon to help Kochi/Kerala commuters make smarter public transit decisions — full build-and-debug cycle from prototype to deployment.
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:bar-chart-2.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> GitHub Analytics
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=sreenandhavr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreenandhavr&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sreenandhavr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sreenandhavr&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
+
+</div>
+
+> 💡 **Want the live contribution "snake" animation** (a snake that eats your commit squares) **and a real visitor counter?**
+> Both need a tiny one-time setup in your own repo — a GitHub Action for the snake, and a Komarev counter badge for views. Say the word and I'll write the exact workflow file and badge markdown for your `sreenandhavr/sreenandhavr` repo.
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> Education
+
+**Master of Vocation (M.Voc) — Software Application Development**
+*Cochin University of Science and Technology (CUSAT), Kochi, Kerala*
+
+**Bachelor of Vocation (B.Voc) — Software Application Development**
+*St Mary's College, Thrissur, Kerala*
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:pen-line.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Building Scalable MERN Applications](https://medium.com/@sreenandhavr161)
@@ -133,12 +133,14 @@ I'm a passionate **Frontend-focused MERN Stack Developer** from **Thrissur, Kera
 - [Performance Optimization Techniques](https://medium.com/@sreenandhavr161)
 <!-- BLOG-POST-LIST:END -->
 
----
+<sub>Tip: connect the [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) GitHub Action so this list auto-updates from your Medium RSS feed instead of being hand-edited.</sub>
 
-## 🌐 Connect with Me
+<br/>
+
+## <img src="https://api.iconify.design/lucide:globe.svg?color=%2338bdae" width="24" height="24" style="vertical-align:middle"/> Let's Connect
 
 <div align="center">
-  
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreenandha/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sreenandhavr161)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sreenandha_raghunath_)
@@ -147,43 +149,33 @@ I'm a passionate **Frontend-focused MERN Stack Developer** from **Thrissur, Kera
 
 </div>
 
----
+<br/>
 
-## 💡 What I Do
+<div align="center">
 
 ```javascript
 const sreenandha = {
-    code: ["JavaScript", "TypeScript", "Kotlin", "HTML", "CSS"],
-    askMeAbout: ["web dev", "tech", "app dev", "dashboard development"],
-    technologies: {
-        frontEnd: {
-            js: ["React", "Next.js"],
-            css: ["SCSS", "Tailwind", "Ant Design", "Material UI"]
-        },
-        backEnd: {
-            js: ["Node", "Express"],
-            database: ["MongoDB"]
-        },
-        mobile: ["Android", "Kotlin"],
-        devOps: ["Git", "GitHub", "GitLab"],
-        tools: ["VS Code", "Postman", "Figma"],
-        apis: ["Clarifai AI", "RESTful APIs"]
+    role: "Full Stack Developer",
+    location: "Thrissur, Kerala, India",
+    status: "Actively interviewing — immediate joiner",
+    languages: ["JavaScript", "TypeScript", "Kotlin"],
+    stack: {
+        frontend: ["React", "Next.js", "Tailwind CSS"],
+        backend: ["Node.js", "Express.js"],
+        databases: ["MongoDB", "MySQL", "PostgreSQL"],
+        cloud: ["AWS", "Docker", "CI/CD"],
+        tools: ["Git", "Postman", "Figma"]
     },
-    currentFocus: "Building scalable MERN applications with AI integration",
-    funFact: "I can detect if your food photo is actually food using AI! 🍕"
+    highlightProjects: ["Kerides", "Sahachari", "Platesy", "Momaa AI", "Ride or Wait"],
+    currentFocus: "DSA practice, system design, and shipping polished full-stack apps",
+    funFact: "Built an AI content filter that detects if your food photo is actually food 🍕"
 };
 ```
 
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdae,100:2196F3&height=100&section=footer"/>
+
 <div align="center">
-  
-**✨ Let's build something amazing together! ✨**
-
-*"I am a detail-oriented and perfectionist developer who believes in writing clean, efficient code."*
-
+<i>"I am a detail-oriented and perfectionist developer who believes in writing clean, efficient code."</i>
 </div>
