@@ -25,7 +25,7 @@ role         → Full Stack Developer, immediate joiner
 based in     → Thrissur, Kerala, India
 core stack   → React · Next.js · TypeScript · Node.js · Express · MongoDB · AWS
 also comfortable with → MySQL · PostgreSQL · Docker · CI/CD
-background   → Co-founded Corestone Innovations (incubated at CITIC, CUSAT — later acquired)
+background   → M VOC Software Application Development graduate from CUSAT
 ```
 
 - <img src="https://api.iconify.design/lucide:rocket.svg?color=%2338bdae" width="16" height="16" style="vertical-align:middle"/> Built **Kerides**, a Next.js Kerala tourism & travel booking platform
@@ -55,7 +55,7 @@ background   → Co-founded Corestone Innovations (incubated at CITIC, CUSAT —
 <br/>
 
 - Built **Kerides**, a Next.js-based Kerala tourism and travel booking platform
-- Startup incubated at **CITIC, CUSAT** and later acquired by a Singapore-based company
+- Startup incubated at **CITIC, CUSAT**
 </details>
 
 <details>
